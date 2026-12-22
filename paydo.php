@@ -17,7 +17,7 @@ class Paydo extends PaymentModule
 	{
 		$this->name = 'paydo';
 		$this->tab = 'payments_gateways';
-		$this->version = '2.2.0';
+		$this->version = '2.2.1';
 		$this->author = 'PAYDO';
 		$this->controllers = ['payment', 'validation', 'failPage', 'callback', 'createOrder'];
 		$this->currencies = true;
